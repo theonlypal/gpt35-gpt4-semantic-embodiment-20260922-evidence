@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite this historical evidence release by author, title, version and repository URL."
+type: dataset
+title: "September 22 semantic embodiment comparison of GPT-3.5 and GPT-4"
+authors:
+  - family-names: "Pal"
+    given-names: "Sharthok Rayan"
+version: "1.0.0"
+date-released: "2026-12-08"
+repository-code: "https://github.com/theonlypal/gpt35-gpt4-semantic-embodiment-20260922-evidence"
+url: "https://github.com/theonlypal/gpt35-gpt4-semantic-embodiment-20260922-evidence/releases/tag/v1.0.0"
